@@ -1,5 +1,5 @@
-# TEMPLATE — the release workflow substitutes 0.1.3 and
-# 23c73d8f721e887eb953744286d988ec72ad132ce73d2ed31ca33cc789996d6c, then pushes the result to broadinstitute/homebrew-kintsugi.
+# TEMPLATE — the release workflow substitutes 0.1.4 and
+# b960bb9ea41242e833d371bf7be2c8f8d50f54033ecdfeea22e4763371767cb8, then pushes the result to broadinstitute/homebrew-kintsugi.
 # Do not edit the copy in the tap by hand; edit this one.
 
 # broadinstitute/kintsugi is PRIVATE while the manuscript is in preparation, so
@@ -49,13 +49,13 @@ end
 class Kintsugi < Formula
   desc "Detect gene fusions from BAM/CRAM using gene-unique k-mers"
   homepage "https://github.com/broadinstitute/kintsugi"
-  version "0.1.3"
+  version "0.1.4"
 
   on_macos do
     on_arm do
-      url "https://github.com/broadinstitute/kintsugi/releases/download/v0.1.3/kintsugi-macos-arm64.tar.gz",
+      url "https://github.com/broadinstitute/kintsugi/releases/download/v0.1.4/kintsugi-macos-arm64.tar.gz",
           using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "23c73d8f721e887eb953744286d988ec72ad132ce73d2ed31ca33cc789996d6c"
+      sha256 "b960bb9ea41242e833d371bf7be2c8f8d50f54033ecdfeea22e4763371767cb8"
     end
   end
 
