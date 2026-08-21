@@ -49,13 +49,13 @@ end
 class Kintsugi < Formula
   desc "Detect gene fusions from BAM/CRAM using gene-unique k-mers"
   homepage "https://github.com/broadinstitute/kintsugi"
-  version "0.1.5"
+  version "0.1.6"
 
   on_macos do
     on_arm do
-      url "https://github.com/broadinstitute/kintsugi/releases/download/v0.1.5/kintsugi-macos-arm64.tar.gz",
+      url "https://github.com/broadinstitute/kintsugi/releases/download/v0.1.6/kintsugi-macos-arm64.tar.gz",
           using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "b78e68b2bed3fda9b54312b51fc465e5a6acfd3f93c3cf4121a3732e7277f42c"
+      sha256 "46403b0e1c01aac7a9cb8a999dd258b9a075271ea14451c74ba741fbb3708355"
     end
   end
 
